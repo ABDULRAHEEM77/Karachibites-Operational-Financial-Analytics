@@ -1,0 +1,41 @@
+rider_id,name,vehicle,zone,join_date,rating
+R001,Danish Raza,Bike,Gulshan-e-Iqbal,2024-07-01,4.3
+R002,Ahmed Qureshi,Bike,Malir,2024-07-22,4.1
+R003,Danish Farooqui,Bike,DHA,2024-04-03,3.8
+R004,Danish Baloch,Bike,Korangi,2024-01-20,4.7
+R005,Hamza Siddiqui,Bike,Korangi,2025-01-08,4.6
+R006,Bilal Baloch,Bike,Bahadurabad,2025-01-28,4.0
+R007,Mehwish Siddiqui,Bike,Korangi,2024-01-15,4.0
+R008,Maryam Baloch,Bike,Nazimabad,2025-09-13,4.6
+R009,Hassan Memon,Scooter,DHA,2024-08-29,4.2
+R010,Hira Siddiqui,Bike,Nazimabad,2025-08-08,4.5
+R011,Maryam Sheikh,Bike,Saddar,2025-12-20,4.8
+R012,Nimra Siddiqui,Scooter,Korangi,2026-02-26,4.7
+R013,Fatima Farooqui,Bike,North Nazimabad,2025-07-16,4.4
+R014,Faizan Butt,Scooter,PECHS,2025-12-22,4.6
+R015,Hassan Memon,Bike,PECHS,2025-01-12,3.8
+R016,Zainab Baloch,Bike,Clifton,2025-07-19,4.7
+R017,Mehwish Butt,Bike,DHA,2025-10-05,3.9
+R018,Mehwish Ansari,Bike,Saddar,2025-08-31,4.1
+R019,Mehwish Raza,Bike,Nazimabad,2025-03-06,4.4
+R020,Iqra Chaudhry,Bike,Gulshan-e-Iqbal,2025-04-11,4.0
+R021,Nimra Hussain,Bike,DHA,2025-08-24,4.7
+R022,Talha Zaidi,Bike,Clifton,2024-01-15,4.4
+R023,Danish Khan,Bike,Nazimabad,2026-03-10,4.8
+R024,Bilal Siddiqui,Bike,Korangi,2025-09-04,4.0
+R025,Mehwish Zaidi,Scooter,Malir,2026-01-23,4.5
+R026,Sara Hussain,Scooter,Clifton,2025-05-06,3.8
+R027,Maryam Ansari,Bike,Saddar,2025-05-11,3.8
+R028,Hira Zaidi,Bike,Korangi,2026-01-16,4.3
+R029,Fatima Butt,Bike,Nazimabad,2024-12-16,4.8
+R030,Usman Butt,Bike,Nazimabad,2024-05-29,4.2
+R031,Talha Khan,Bike,Nazimabad,2024-12-31,4.3
+R032,Ayesha Baloch,Bike,Saddar,2026-01-15,4.8
+R033,Zainab Jamal,Bike,Saddar,2024-07-13,3.9
+R034,Hassan Baloch,Bike,Korangi,2024-05-10,4.7
+R035,Faizan Chaudhry,Bike,Nazimabad,2025-03-30,4.6
+R036,Ahmed Jamal,Bike,Clifton,2024-02-21,4.5
+R037,Mehwish Chaudhry,Bike,Saddar,2025-05-09,4.1
+R038,Maryam Qureshi,Scooter,North Nazimabad,2025-05-21,4.7
+R039,Ali Chaudhry,Bike,Nazimabad,2024-10-12,4.9
+R040,Hassan Zaidi,Bike,DHA,2024-09-16,4.1
