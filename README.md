@@ -83,7 +83,8 @@ The analysis aims to support business decisions related to:
 (<img width="1325" height="747" alt="Karachi_Excutive_Dashboard 2 2026-11-28 150045" src="https://github.com/user-attachments/assets/58ed33f0-8740-4f10-a0b4-11805f01307b" />)
 
 ### Rider & Fraud Analysis
-(![Rider and Fraud Analysis](<img width="1326" height="747" alt="Karachi_Excutive_Dashboard 2026-11-28 145936" src="https://github.com/user-attachments/assets/771140e1-ba3c-497e-8685-a18c5180cfe7" />)
+<img width="1326" height="747" alt="Karachi_Excutive_Dashboard 2026-11-28 145936" src="https://github.com/user-attachments/assets/ae92aab1-9ab0-4e04-9a8b-83159c683cf0" />
+
 
 ## 📁 Repository Structure
 
